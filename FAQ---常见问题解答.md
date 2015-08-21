@@ -1,0 +1,3 @@
+## 软件可以打开，但小黄船一直上上下下的，然后就没有然后了……
+
+可以尝试清空用户目录下的`WhoCallsTheFleet`目录，对于Windows 7和以上版本的Windows系统，具体位置在`C:\Users\[你的用户名]\AppData\Local\WhoCallsTheFleet`
