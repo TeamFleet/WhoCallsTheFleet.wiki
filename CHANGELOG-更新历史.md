@@ -1,3 +1,5 @@
+**v0.28.1** 及之后版本的更新说明请移步至[项目发布页](https://github.com/TeamFleet/WhoCallsTheFleet/releases)
+
 ### v0.28.0
 
 **综合**
